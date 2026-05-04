@@ -1,0 +1,17 @@
+# Build artifacts
+target/
+
+# OMC runtime state (not research docs)
+.omc/state/
+.omc/logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~

@@ -1,0 +1,20 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/system-v-core",
+    "crates/system-v-orchestration",
+    "crates/system-v-knowledge",
+    "crates/system-v-persistence",
+]
+exclude = [
+    "vendor",
+]
+
+[workspace.dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+tokio = { version = "1", features = ["full"] }
+futures = "0.3"
+async-trait = "0.1"
+pin-project-lite = "0.2"
